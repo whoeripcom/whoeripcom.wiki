@@ -2,7 +2,7 @@
 
 Welcome to the WhoerIP Glossary, your comprehensive reference for terms related to IP analysis, browser fingerprinting, VPN/proxy detection, anti-fraud techniques, and online anonymity. Use this resource to better understand the technology behind internet privacy, tracking, and defense tools.
 
-A
+## A
 
 Account Farming – Creating or buying large numbers of online accounts to bypass restrictions or for malicious use.
 
@@ -26,7 +26,7 @@ Audio Fingerprinting – Tracking method based on analyzing the sound card and a
 
 Automated Browsing Detection – Identifying non-human browsing behavior using pattern recognition and JavaScript tests.
 
-B
+## B
 
 Behavioral Analytics – Tracking and analyzing user behavior to detect anomalies or fraudulent patterns.
 
@@ -52,7 +52,7 @@ Browser Tracking – Monitoring and storing a user's activity across sessions or
 
 Browser User-Agent – A browser's identifier string sent to websites indicating its type and version.
 
-C
+## C
 
 Canvas Fingerprinting – Drawing invisible elements on canvas and analyzing rendering differences to identify devices.
 
