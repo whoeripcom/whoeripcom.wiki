@@ -86,7 +86,7 @@ Cookie Manager – Tools or settings that let users manage and delete browser co
 
 Cross-Site Tracking – Tracking users across different domains using shared identifiers or cookies.
 
-D
+## D
 
 Data Scraping – Automatically extracting data from websites or services.
 
@@ -134,7 +134,7 @@ Font Data – Information about installed or rendered fonts, often used in finge
 
 Fonts Fingerprint – Unique identifier created based on font availability and rendering.
 
-G
+## G
 
 Geolocation Access – Requesting permission to access user location via the browser.
 
@@ -148,7 +148,7 @@ Google Penalty – Search ranking punishment due to policy violations.
 
 Google Topics API – Privacy-oriented alternative to tracking cookies using topic-based ads.
 
-H
+## H
 
 Hardware Concurrency – Number of processor threads available, used in fingerprinting.
 
@@ -170,7 +170,7 @@ HTTP/2 Fingerprinting – Identifying clients by patterns in HTTP/2 traffic.
 
 Human Typing Simulation – Mimicking natural typing speed and pauses to bypass bot detection.
 
-I
+## I
 
 Identity Spoofing – Faking identity or credentials in a digital context.
 
@@ -190,15 +190,15 @@ IP Rotation – Regularly changing IP addresses to avoid detection.
 
 IP Spoofing – Falsifying the source IP address of network traffic.
 
-J
+## J
 
 JavaScript Behavioral Tests – Scripts that analyze user behavior to detect automation.
 
-K
+## K
 
 Keystroke Dynamics – Behavioral biometrics based on typing rhythm.
 
-M
+## M
 
 Malware Fingerprinting – Identifying malware via its behavioral or code fingerprint.
 
@@ -206,11 +206,11 @@ Mouse Movement Emulation – Simulating cursor movement to appear human.
 
 Multi-Session Browsing – Managing multiple isolated browser sessions.
 
-O
+## O
 
 Online Anonymity – State of using the internet without revealing identity.
 
-P
+## P
 
 P2P Networks – Decentralized peer-to-peer systems.
 
@@ -230,7 +230,7 @@ Proxy Management – Tools and methods to rotate, manage, and configure proxies.
 
 Proxy Server – An intermediary server between user and destination website.
 
-R
+## R
 
 Referrer Spoofing – Modifying the referrer header to hide the source page.
 
@@ -242,7 +242,7 @@ Reverse Proxy – A server that routes incoming traffic to other servers interna
 
 Rotating Proxy – A proxy that changes its IP on every request or session.
 
-S
+## S
 
 Sandbox Browsing – Running browser sessions in isolated environments.
 
@@ -270,7 +270,7 @@ Stealth Browsing – Browsing without leaving detectable traces.
 
 Supercookies – Tracking mechanisms stored outside regular cookies.
 
-T
+## T
 
 TCP Stack – The implementation of TCP used by a system, often fingerprintable.
 
@@ -282,7 +282,7 @@ Traffic Fingerprinting – Analyzing encrypted traffic patterns to infer activit
 
 Transparent Proxy – A proxy that doesn't modify requests or hide itself.
 
-U
+## U
 
 Unmasked Renderer – The actual graphics renderer revealed by WebGL.
 
@@ -292,13 +292,13 @@ User Agent Spoofing – Faking browser user-agent string.
 
 User-Agent Redirection – Redirecting users based on their user-agent string.
 
-V
+## V
 
 Virtual Browser – A browser running in a virtual environment.
 
 VPN Kill Switch – A feature that blocks traffic if the VPN connection drops.
 
-W
+## W
 
 WebDriver Detection – Detecting automation tools like Selenium.
 
@@ -318,7 +318,7 @@ WebRTC Protocol – Protocol suite enabling browser-based real-time communicatio
 
 WebRTC STUN – Protocol component that may reveal internal IPs.
 
-Z
+## Z
 
 Zombie Cookies – Cookies that resurrect themselves from multiple storage locations.
 
